@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Identidade Visual - Prefeitura de Nova Tebas</title>
+   <meta name="description" content="Logos da Prefeitura Municipal de Nova Tebas-PR e departamentos">
+   <link rel="icon" href="src/assets/img/prefeitura/brasao.png">
+   <link rel="stylesheet" href="src/assets/css/styles.css">
+   <!--=============== AOS ANIMATION ===============-->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+   <!--=============== GOOGLE FONTS ===============-->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+   <section id="init"></section>
+
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#init" class="nav__logo">
+            <img src="src/assets/img/prefeitura/brasao.png" alt="Brasão Nova Tebas">
+            <div class="nav__logo-text">
+               <span>Identidade Visual</span>
+               <strong>Nova Tebas - PR</strong>
+            </div>
+         </a>
+
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li class="nav__item"><a href="#prefeitura" class="nav__link">Prefeitura</a></li>
+               <li class="nav__item"><a href="#secretarias" class="nav__link">Secretarias</a></li>
+            </ul>
+            <button class="theme-toggle" id="bg-toggle" title="Alternar fundo dos cards para visualizar logos brancas">
+               <i class="ri-contrast-2-line"></i>
+               <span>Fundo Escuro</span>
+            </button>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== HERO / BANNER ====================-->
+      <section class="hero">
+         <div class="container hero__content" data-aos="fade-up">
+            <span class="hero__badge">Acervo Digital</span>
+            <h1 class="hero__title">Identidade Visual Oficial</h1>
+            <p class="hero__subtitle">
+               Repositório oficial de brasões, logotipos institucionais e marcas da Prefeitura municipal de Nova Tebas - PR para uso em materiais gráficos e digitais.
+            </p>
+         </div>
+      </section>
+
+      <!--==================== PREFEITURA (DESTAQUE) ====================-->
+      <section class="section" id="prefeitura">
+         <div class="container">
+            <div class="section__header" data-aos="fade-up">
+               <h2 class="section__title">Prefeitura Municipal</h2>
+               <p class="section__description">Brasões oficiais e versões principais da marca do município.</p>
+            </div>
+
+            <div class="logos__grid logos__grid--featured" id="prefeitura-grid">
+               <!-- Preenchido via JavaScript -->
+            </div>
+         </div>
+      </section>
+
+      <!--==================== SECRETARIAS ====================-->
+      <section class="section section--alt" id="secretarias">
+         <div class="container">
+            <div class="section__header" data-aos="fade-up">
+               <h2 class="section__title">Secretarias e Departamentos</h2>
+               <p class="section__description">Selecione uma secretaria para filtrar ou baixe diretamente a versão desejada.</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filters" id="filter-buttons" data-aos="fade-up">
+               <button class="filter__btn active" data-filter="all">Todas</button>
+               <!-- Botões gerados dinamicamente pelo JS -->
+            </div>
+
+            <!-- Grid de Secretarias -->
+            <div class="secretarias__container" id="secretarias-container">
+               <!-- Preenchido via JavaScript -->
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="container footer__container">
+         <div class="footer__info">
+            <img src="src/assets/img/prefeitura/NOVA_LOGO_PREFEITURA_BRANCA.png" alt="Prefeitura de Nova Tebas" class="footer__logo">
+            <address class="footer__address">
+               Prefeitura Municipal de Nova Tebas - Paraná<br>
+               Portal Oficial de Identidade Visual
+            </address>
+         </div>
+
+         <div class="footer__bottom">
+            <p>&#169; Departamento de Tecnologia - Prefeitura Municipal de Nova Tebas-PR</p>
+            <div class="footer__social">
+               <a href="https://www.instagram.com/prefeitura_de_novatebas" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i class="ri-instagram-line"></i>
+               </a>
+               <a href="https://www.facebook.com/PrefeituraMunicipalDeNovaTebas" target="_blank" rel="noopener" aria-label="Facebook">
+                  <i class="ri-facebook-circle-fill"></i>
+               </a>
+            </div>
+         </div>
+      </div>
+   </footer>
+
+   <!--=============== AOS JS ===============-->
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <!--=============== MAIN JS ===============-->
+   <script src="src/assets/js/main.js"></script>
+</body>
+
+</html>
