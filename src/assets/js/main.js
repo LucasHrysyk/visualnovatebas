@@ -184,7 +184,7 @@ const secretariasData = [
   },
   {
     id: "licitacao",
-    titulo: "Departamento de Licitação",
+    titulo: "Secretaria de Licitação",
     icone: "ri-file-list-3-line",
     logos: [
       {
